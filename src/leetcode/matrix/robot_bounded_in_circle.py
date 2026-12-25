@@ -59,7 +59,7 @@ class Solution:
 
         rightTurns = {"N": "E", "E": "S", "S": "W", "W": "N"}
 
-        (x, y) = (0, 0)
+        x, y = (0, 0)
         facing = "N"
 
         for instruction in instructions:

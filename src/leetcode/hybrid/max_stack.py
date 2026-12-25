@@ -116,7 +116,7 @@ class MaxStack:
         self.__deleteMax()
 
         # Return the front of the of heap.
-        (_, _, node) = self.max_heap[0]
+        _, _, node = self.max_heap[0]
         return node.value
 
     def popMax(self) -> int:
@@ -124,7 +124,7 @@ class MaxStack:
         self.__deleteMax()
 
         # Pop off the front of the heap, which is efficient to do so here (we don't have to delete from the middle).
-        (_, _, node) = heappop(self.max_heap)
+        _, _, node = heappop(self.max_heap)
 
         # Delete from the linked list, which is also efficient to do here.
         self.__deleteNode(node)
@@ -156,7 +156,7 @@ class MaxStack:
 
     def __deleteMax(self):
         while self.max_heap:
-            (_, _, node) = self.max_heap[0]
+            _, _, node = self.max_heap[0]
 
             # If the front of the heap is actually something we have deleted, then any peekMax or popMax operation will
             # return the wrong value.  If that is the case, remove them from the heap in an efficient way right now.
