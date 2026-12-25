@@ -36,7 +36,7 @@ class Solution:
         edge_set: set[tuple[int, int]] = set()
 
         def normalizeEdge(edge: tuple[int, int]) -> tuple[int, int]:
-            (a, b) = edge
+            a, b = edge
             return (a, b) if a < b else (b, a)
 
         def hasEdge(edge: tuple[int, int]) -> bool:
@@ -108,7 +108,7 @@ class Solution:
             # With 4 nodes, we can only connect them in 3 distinct ways:
             pairs = [((a, b), (c, d)), ((a, c), (b, d)), ((a, d), (c, b))]
             for pair in pairs:
-                (e1, e2) = pair
+                e1, e2 = pair
                 if not hasEdge(e1) and not hasEdge(e2):
                     return True
 

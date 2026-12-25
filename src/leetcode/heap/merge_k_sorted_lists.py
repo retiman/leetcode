@@ -52,7 +52,7 @@ class Solution:
         current = sentinel
 
         while min_heap:
-            (_, _, smallest) = heappop(min_heap)
+            _, _, smallest = heappop(min_heap)
 
             # Advance the current node and push the smallest element in.
             current.next = smallest

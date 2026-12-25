@@ -41,9 +41,9 @@ class SparseVector:
 
     def dotProduct(self, vec: "SparseVector") -> int:
         # Get the vectors in order of size; we'll iterate over the smaller vector.
-        (smaller, larger) = (self.mapping, vec.mapping)
+        smaller, larger = (self.mapping, vec.mapping)
         if len(self.mapping) >= len(vec.mapping):
-            (smaller, larger) = (vec.mapping, self.mapping)
+            smaller, larger = (vec.mapping, self.mapping)
 
         result = 0
         for i, value in smaller.items():

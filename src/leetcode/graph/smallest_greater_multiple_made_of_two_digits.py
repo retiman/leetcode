@@ -35,7 +35,7 @@ class Solution:
 
         # We always want to start generating numbers from the smaller digit first, so let's rearrange them so that the
         # smaller digit is digit1.
-        (d1, d2) = (digit1, digit2) if digit1 < digit2 else (digit2, digit1)
+        d1, d2 = (digit1, digit2) if digit1 < digit2 else (digit2, digit1)
 
         # Convert the digits to strings; this will be useful in building our number later.
         s1 = str(d1)

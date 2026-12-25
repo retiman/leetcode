@@ -69,7 +69,7 @@ class Solution:
         # Process tasks.
         while max_heap or queue:
             if queue:
-                (f, c) = queue[0]
+                f, c = queue[0]
                 if c == cycle:
                     queue.popleft()
                     heappush(max_heap, f)

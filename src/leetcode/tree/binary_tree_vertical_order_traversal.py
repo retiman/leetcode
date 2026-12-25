@@ -55,7 +55,7 @@ class Solution:
         # The rest of the algorithm is a standard BFS.  We don't need to maintain a visited set because the nodes are
         # guaranteed to be organized as a tree, so we can't visit the same node twice.
         while queue:
-            (node, col) = queue.popleft()
+            node, col = queue.popleft()
 
             # Add the node to this map for bookkeeping.
             mapping[col].append(node.val)

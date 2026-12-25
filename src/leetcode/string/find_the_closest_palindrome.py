@@ -46,7 +46,7 @@ class Solution:
             return str(n - 1)
 
         # Split up the string so we have the left prefix (and middle) in case we need it.
-        (left, mid) = self.__findPrefix(text)
+        left, mid = self.__findPrefix(text)
 
         # Find possible candidates for the closest palindrome.
         candidates = self.__findCandidates(text, left, mid)
